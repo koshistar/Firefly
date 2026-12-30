@@ -54,7 +54,7 @@ export const commentConfig: CommentConfig = {
 	//giscus评论系统配置
 	giscus: {
 		// 设置 Giscus 评论系统仓库
-		repo: "koshistar/koshistar.github.io",
+		repo: "koshistar/Firefly",
 		// 设置 Giscus 评论系统仓库ID
 		repoId: "R_kgDOTHikAg",
 		// 设置 Giscus 评论系统分类
