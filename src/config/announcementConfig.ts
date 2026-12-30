@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "公告",
 
 	// 公告内容
-	content: "有没有不开空调的自习室啊",
+	content: "先生离去之后，需要自己寻找活下去的勇气。",
 
 	// 是否允许用户关闭公告
 	closable: true,

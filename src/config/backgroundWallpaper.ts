@@ -100,6 +100,9 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				"不是很精彩呢，但我想继续听下去",
 				"举世皆浊我独清，众人皆醉我独醒",
 				"为了能够再一次爱上这个世界",
+				"在其他人变得幸福之前，我无法幸福",
+				"鞠躬尽瘁，死而后已",
+				"健康第三，研究与创作第一",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
